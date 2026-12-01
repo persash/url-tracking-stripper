@@ -1,2 +1,2 @@
 # track-stripper
-strips trackers from url
+browser extension that strips trackers from url (ex youtube.com, instagram, etc)
